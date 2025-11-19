@@ -23,7 +23,8 @@ export default function Services() {
       </div>
       <h4 className="feature-title">App Development</h4>
       <p className="feature-text">
-        We create modern, scalable mobile applications for every platform.
+        {/* We create modern, scalable mobile applications for every platform. */}
+        We have expertise in multifarious mobile apps development that will be helpfull in propelling the business in the online market.
       </p>
     </div>
 
@@ -39,7 +40,8 @@ export default function Services() {
       </div>
       <h4 className="feature-title">Web Development</h4>
       <p className="feature-text">
-        Full-stack web solutions from UI to backend infrastructure.
+        {/* Full-stack web solutions from UI to backend infrastructure. */}
+        We take care of every aspect of website design from programming, copywriting and graphic design to complete development of your website.
       </p>
     </div>
 
@@ -52,7 +54,8 @@ export default function Services() {
       </div>
       <h4 className="feature-title">Custom Applications</h4>
       <p className="feature-text">
-        Tailor-made applications to fit the exact needs of your business.
+        {/* Tailor-made applications to fit the exact needs of your business. */}
+        We have the best team to develop Custom Applications according to the requirement of the customers.
       </p>
     </div>
   </div>
@@ -67,7 +70,8 @@ export default function Services() {
       </div>
       <h4 className="feature-title">Digital Marketing</h4>
       <p className="feature-text">
-        Smart marketing strategies to grow your online presence.
+        {/* Smart marketing strategies to grow your online presence. */}
+        Search Engine optimization, Email Marketing, Facebook Marketing, Youtube Marketing, Instagram Marketing
       </p>
     </div>
 

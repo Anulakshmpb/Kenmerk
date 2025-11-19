@@ -28,7 +28,7 @@ export default function About() {
   return (
     <div
       ref={ref}
-      className="relative w-full min-h-screen flex items-center justify-center py-20 px-6 "
+      className="relative w-max-6xl min-h-screen flex items-center justify-center py-20 px-6 "
     >
     
       <div className="absolute inset-0 pointer-events-none flex items-center justify-center opacity-70">
@@ -210,10 +210,8 @@ export default function About() {
           scale: 1,
           transition: { duration: 9 },
         }}
-        className="relative w-full md:w-1/2 bg-white/10 backdrop-blur-lg border border-white/20 rounded-[22px]
-p-6 sm:p-8 md:p-10 shadow-lg shadow-grey 
-hover:shadow-blue-600/40 hover:border-blue-400/40 transition-all duration-300 ease-out
-overflow-hidden"
+        className="relative w-full md:w-1/2 bg-white/10 backdrop-blur-lg border border-white/20 rounded-[22px] p-6 sm:p-8 md:p-10 shadow-lg shadow-grey 
+hover:shadow-blue-600/40 hover:border-blue-400/40 transition-all duration-300 ease-out overflow-hidden"
       >
         
         <motion.div
@@ -254,3 +252,5 @@ overflow-hidden"
     </div>
   );
 }
+
+

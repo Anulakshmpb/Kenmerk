@@ -16,10 +16,10 @@
 
 
 .feature-card {
-  width: 16rem;
+  width: 20rem;
   background: linear-gradient(to right, #38387e, #181841);
   border-radius: 1rem;
-  padding: 1.5rem;
+  padding: 2rem;
   position: relative;
   overflow: hidden;
   box-shadow: 0 0 10px rgba(33, 33, 34, 0.7);

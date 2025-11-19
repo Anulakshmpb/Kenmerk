@@ -65,8 +65,6 @@ export default function Section() {
   );
 }
 
-
-// ⭐ Reusable Row Component
 function AnimatedRow({ leftCard, rightCard, leftImage, rightImage, reverse }) {
 
   const rowRef = useRef(null);
